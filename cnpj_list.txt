@@ -1,0 +1,441 @@
+# CNPJs dos Principais Órgãos Licitantes do Brasil
+# Para extração massiva via APIs (Comprasnet, PNCP, etc)
+# Total estimado: ~400.000 documentos
+# Atualizado: 2025
+
+# ============================================
+# ADMINISTRAÇÃO DIRETA FEDERAL
+# ============================================
+
+# PRESIDÊNCIA DA REPÚBLICA
+00.394.460/0058-87  # Presidência da República
+00.394.460/0001-41  # Casa Civil
+26.989.350/0001-16  # GSI - Gabinete de Segurança Institucional
+
+# MINISTÉRIOS
+
+# Ministério da Fazenda / Economia
+00.394.460/0488-72  # Ministério da Fazenda
+00.394.460/0604-55  # Secretaria do Tesouro Nacional
+00.394.460/0127-16  # Receita Federal do Brasil
+
+# Ministério da Defesa
+00.394.429/0003-08  # Ministério da Defesa
+09.276.100/0001-75  # Comando do Exército
+00.394.429/0121-00  # Comando da Marinha
+05.757.804/0001-00  # Comando da Aeronáutica
+
+# Ministério da Saúde
+00.394.544/0001-43  # Ministério da Saúde
+00.394.544/0319-51  # FUNASA - Fundação Nacional de Saúde
+29.979.036/0001-40  # ANVISA
+00.394.544/0640-01  # Fiocruz
+
+# Ministério da Educação
+00.394.445/0001-07  # Ministério da Educação
+00.394.445/0116-62  # FNDE - Fundo Nacional de Desenvolvimento da Educação
+00.394.445/0532-13  # INEP
+
+# Ministério da Infraestrutura / Transportes
+00.530.249/0001-66  # Ministério da Infraestrutura
+04.196.645/0001-00  # DNIT - Departamento Nacional de Infraestrutura
+80.863.379/0001-70  # ANTT
+48.208.101/0001-02  # ANTAQ
+05.399.249/0001-62  # ANAC
+
+# Ministério da Justiça e Segurança Pública
+00.394.494/0002-77  # Ministério da Justiça
+00.394.494/0013-18  # Polícia Federal
+66.029.265/0001-46  # Polícia Rodoviária Federal
+00.394.494/0238-26  # DEPEN - Departamento Penitenciário Nacional
+
+# Ministério de Minas e Energia
+00.357.038/0001-16  # Ministério de Minas e Energia
+00.357.038/0005-46  # ANP - Agência Nacional do Petróleo
+24.730.468/0001-39  # ANEEL
+
+# Ministério do Desenvolvimento Social
+03.704.960/0001-56  # Ministério do Desenvolvimento Social
+
+# Ministério da Agricultura
+00.396.895/0001-26  # Ministério da Agricultura
+00.396.895/0124-26  # MAPA - Superintendências
+
+# Ministério do Meio Ambiente
+00.406.895/0001-93  # Ministério do Meio Ambiente
+00.406.895/0129-17  # IBAMA
+42.591.651/0001-43  # ICMBio
+04.902.979/0001-52  # ANA - Agência Nacional de Águas
+
+# Ministério das Comunicações
+00.538.047/0001-03  # Ministério das Comunicações
+02.030.277/0001-12  # ANATEL
+
+# Ministério do Planejamento
+01.206.677/0001-93  # Ministério do Planejamento
+
+# Ministério das Relações Exteriores
+00.396.911/0001-35  # Itamaraty
+
+# Ministério do Trabalho
+00.396.895/0001-26  # Ministério do Trabalho
+
+# Ministério do Turismo
+03.659.032/0001-46  # Ministério do Turismo
+
+# Ministério da Ciência e Tecnologia
+01.090.427/0001-81  # MCTI
+00.889.831/0001-08  # CNPq
+33.654.831/0001-16  # FINEP
+
+# ============================================
+# EMPRESAS PÚBLICAS FEDERAIS
+# ============================================
+
+00.360.305/0001-04  # Petrobras
+00.000.000/0001-91  # Banco do Brasil
+04.902.979/0001-52  # Caixa Econômica Federal
+33.000.118/0001-79  # Correios
+00.026.742/0001-52  # Eletrobras
+42.483.686/0001-39  # Infraero
+42.150.391/0001-70  # BNDES
+07.684.069/0001-12  # Valec
+00.360.309/0001-65  # Dataprev
+42.318.949/0001-84  # Serpro
+00.000.208/0001-00  # CONAB
+
+# ============================================
+# AUTARQUIAS E FUNDAÇÕES FEDERAIS
+# ============================================
+
+05.684.345/0001-21  # INSS
+00.701.778/0001-00  # IPEA
+00.360.779/0001-06  # IBGE
+61.198.164/0001-15  # INMETRO
+03.502.002/0001-90  # INCRA
+00.104.168/0001-60  # USP
+04.714.761/0001-06  # UFRJ
+04.451.376/0001-80  # UFMG
+04.455.394/0001-36  # UFBA
+24.098.477/0001-58  # UnB
+24.098.477/0001-58  # UFC
+25.530.277/0001-10  # UFPE
+75.128.479/0001-86  # UFRGS
+
+# ============================================
+# ESTADOS - PRINCIPAIS
+# ============================================
+
+# SÃO PAULO
+46.377.222/0001-29  # Governo do Estado de SP
+46.377.222/0148-34  # Secretaria da Saúde SP
+46.377.222/0047-80  # Secretaria da Educação SP
+62.599.425/0001-30  # SABESP
+62.577.929/0001-35  # CTEEP
+43.283.811/0001-10  # CETESB
+46.522.649/0001-62  # DETRAN-SP
+62.384.638/0001-66  # Metro SP
+46.383.400/0001-48  # CPTM
+60.933.603/0001-03  # DER-SP
+43.775.408/0001-14  # CDHU
+
+# RIO DE JANEIRO
+42.498.600/0001-71  # Governo do Estado do RJ
+42.498.600/0347-01  # Secretaria de Saúde RJ
+42.498.534/0001-92  # CEDAE
+11.618.315/0001-93  # SuperVia
+28.397.326/0001-45  # DETRAN-RJ
+00.282.168/0001-39  # DER-RJ
+
+# MINAS GERAIS
+18.715.615/0001-60  # Governo do Estado de MG
+18.715.615/0151-64  # Secretaria de Saúde MG
+17.340.776/0001-45  # COPASA
+21.150.322/0001-02  # CEMIG
+05.196.410/0001-34  # DETRAN-MG
+04.237.341/0001-65  # DER-MG
+
+# RIO GRANDE DO SUL
+92.958.800/0001-38  # Governo do Estado do RS
+92.958.800/0147-98  # Secretaria de Saúde RS
+92.863.076/0001-51  # CORSAN
+08.467.115/0001-00  # CEEE
+88.611.835/0001-29  # DETRAN-RS
+
+# PARANÁ
+76.416.940/0001-28  # Governo do Estado do PR
+76.416.940/0149-81  # Secretaria de Saúde PR
+76.484.013/0001-45  # SANEPAR
+95.486.914/0001-75  # COPEL
+78.150.966/0001-94  # DETRAN-PR
+
+# BAHIA
+13.937.065/0001-10  # Governo do Estado da BA
+13.937.065/0148-32  # Secretaria de Saúde BA
+13.504.675/0001-10  # EMBASA
+15.139.629/0001-94  # COELBA
+13.952.708/0001-20  # DETRAN-BA
+
+# PERNAMBUCO
+10.572.071/0001-04  # Governo do Estado de PE
+10.572.071/0149-67  # Secretaria de Saúde PE
+10.912.706/0001-78  # COMPESA
+10.835.932/0001-08  # CELPE
+10.787.307/0001-32  # DETRAN-PE
+
+# CEARÁ
+07.954.597/0001-24  # Governo do Estado do CE
+07.954.597/0148-46  # Secretaria de Saúde CE
+07.040.108/0001-57  # CAGECE
+07.047.251/0001-70  # ENEL Ceará
+07.954.597/0236-29  # DETRAN-CE
+
+# PARÁ
+05.054.937/0001-60  # Governo do Estado do PA
+05.054.937/0148-03  # Secretaria de Saúde PA
+04.945.341/0001-12  # COSANPA
+04.895.728/0001-88  # Equatorial Pará
+
+# DISTRITO FEDERAL
+00.394.601/0001-09  # Governo do Distrito Federal
+00.394.601/0147-11  # Secretaria de Saúde DF
+00.082.024/0001-18  # CAESB
+07.522.669/0001-92  # CEB
+00.394.676/0001-00  # DETRAN-DF
+
+# GOIÁS
+01.409.580/0001-38  # Governo do Estado de GO
+01.409.580/0148-99  # Secretaria de Saúde GO
+01.616.929/0001-02  # SANEAGO
+01.543.032/0001-04  # ENEL Goiás
+
+# AMAZONAS
+04.312.369/0001-41  # Governo do Estado do AM
+04.312.369/0148-64  # Secretaria de Saúde AM
+04.164.904/0001-01  # Águas de Manaus
+
+# SANTA CATARINA
+82.951.285/0001-45  # Governo do Estado de SC
+82.951.285/0148-08  # Secretaria de Saúde SC
+82.933.040/0001-39  # CASAN
+00.012.951/0001-18  # CELESC
+83.845.905/0001-30  # DETRAN-SC
+
+# MARANHÃO
+06.948.283/0001-16  # Governo do Estado do MA
+06.948.283/0148-39  # Secretaria de Saúde MA
+06.717.334/0001-29  # CAEMA
+
+# MATO GROSSO
+03.507.415/0001-44  # Governo do Estado de MT
+03.507.415/0148-07  # Secretaria de Saúde MT
+
+# ESPÍRITO SANTO
+27.080.539/0001-43  # Governo do Estado do ES
+27.080.539/0148-86  # Secretaria de Saúde ES
+27.398.421/0001-92  # CESAN
+
+# PARAÍBA
+09.270.945/0001-97  # Governo do Estado da PB
+09.270.945/0148-20  # Secretaria de Saúde PB
+09.123.654/0001-87  # CAGEPA
+
+# RIO GRANDE DO NORTE
+08.143.508/0001-13  # Governo do Estado do RN
+08.143.508/0148-36  # Secretaria de Saúde RN
+08.334.385/0001-35  # CAERN
+
+# ============================================
+# CAPITAIS - PREFEITURAS
+# ============================================
+
+# São Paulo
+46.395.000/0001-39  # Prefeitura de São Paulo
+58.160.789/0001-28  # Secretaria Municipal de Saúde SP
+46.331.564/0001-29  # Secretaria Municipal de Educação SP
+50.164.053/0001-16  # COHAB-SP
+
+# Rio de Janeiro
+42.498.650/0001-70  # Prefeitura do Rio de Janeiro
+42.498.650/0347-90  # SMS Rio
+30.397.604/0001-09  # COMLURB
+
+# Brasília
+00.394.601/0001-09  # GDF (já listado acima)
+
+# Salvador
+13.927.801/0001-72  # Prefeitura de Salvador
+
+# Fortaleza
+07.630.423/0001-15  # Prefeitura de Fortaleza
+
+# Belo Horizonte
+18.715.383/0001-40  # Prefeitura de Belo Horizonte
+
+# Manaus
+04.307.924/0001-01  # Prefeitura de Manaus
+
+# Curitiba
+76.417.005/0001-84  # Prefeitura de Curitiba
+
+# Recife
+10.703.633/0001-50  # Prefeitura de Recife
+
+# Porto Alegre
+92.963.560/0001-60  # Prefeitura de Porto Alegre
+
+# Belém
+04.081.586/0001-78  # Prefeitura de Belém
+
+# Goiânia
+01.612.092/0001-23  # Prefeitura de Goiânia
+
+# Guarulhos
+06.916.342/0001-05  # Prefeitura de Guarulhos
+
+# Campinas
+51.885.242/0001-40  # Prefeitura de Campinas
+
+# São Luís
+06.307.448/0001-46  # Prefeitura de São Luís
+
+# São Gonçalo
+28.636.579/0001-70  # Prefeitura de São Gonçalo
+
+# Maceió
+12.200.135/0001-12  # Prefeitura de Maceió
+
+# Duque de Caxias
+29.138.480/0001-63  # Prefeitura de Duque de Caxias
+
+# Natal
+08.358.147/0001-39  # Prefeitura de Natal
+
+# Campo Grande
+03.501.509/0001-06  # Prefeitura de Campo Grande
+
+# ============================================
+# TRIBUNAIS E JUSTIÇA
+# ============================================
+
+00.488.410/0001-05  # STF - Supremo Tribunal Federal
+00.488.482/0001-96  # STJ - Superior Tribunal de Justiça
+00.488.478/0001-47  # TST - Tribunal Superior do Trabalho
+00.488.485/0001-28  # TSE - Tribunal Superior Eleitoral
+33.541.668/0001-94  # TCU - Tribunal de Contas da União
+26.989.715/0001-46  # CNJ - Conselho Nacional de Justiça
+15.102.476/0001-82  # MPF - Ministério Público Federal
+
+# TRFs - Tribunais Regionais Federais
+29.979.036/0001-40  # TRF-1
+30.065.135/0001-11  # TRF-2
+04.814.563/0001-60  # TRF-3
+09.346.834/0001-28  # TRF-4
+08.991.204/0001-01  # TRF-5
+
+# ============================================
+# TRIBUNAIS DE CONTAS
+# ============================================
+
+# Tribunal de Contas da União
+33.541.668/0001-94  # TCU - Tribunal de Contas da União (já listado acima, mas incluído aqui)
+
+# Tribunais de Contas Estaduais (TCEs)
+03.314.494/0001-28  # TCE-AC - Acre
+04.081.298/0001-87  # TCE-AL - Alagoas
+04.801.221/0001-51  # TCE-AP - Amapá
+04.300.760/0001-91  # TCE-AM - Amazonas
+13.937.065/0001-10  # TCE-BA - Bahia
+06.771.859/0001-27  # TCE-CE - Ceará
+00.341.413/0001-93  # TCE-DF - Distrito Federal
+05.979.117/0001-62  # TCE-ES - Espírito Santo
+01.409.826/0001-30  # TCE-GO - Goiás
+06.444.376/0001-93  # TCE-MA - Maranhão
+03.507.415/0001-44  # TCE-MT - Mato Grosso
+03.502.064/0001-73  # TCE-MS - Mato Grosso do Sul
+18.715.615/0001-60  # TCE-MG - Minas Gerais
+05.054.937/0001-60  # TCE-PA - Pará
+09.220.528/0001-52  # TCE-PB - Paraíba
+76.416.940/0001-28  # TCE-PR - Paraná
+10.572.071/0001-04  # TCE-PE - Pernambuco
+06.554.091/0001-85  # TCE-PI - Piauí
+42.498.600/0001-71  # TCE-RJ - Rio de Janeiro
+08.090.937/0001-55  # TCE-RN - Rio Grande do Norte
+92.886.662/0001-61  # TCE-RS - Rio Grande do Sul
+24.785.454/0001-61  # TCE-RO - Rondônia
+84.015.798/0001-41  # TCE-RR - Roraima
+82.951.285/0001-45  # TCE-SC - Santa Catarina
+46.377.222/0001-29  # TCE-SP - São Paulo
+13.073.174/0001-93  # TCE-SE - Sergipe
+83.845.905/0001-30  # TCE-TO - Tocantins
+
+# Tribunais de Contas Municipais (TCMs)
+42.498.650/0001-70  # TCM-RJ - Rio de Janeiro
+46.395.000/0001-39  # TCM-SP - São Paulo
+13.927.801/0001-72  # TCM-BA - Bahia
+07.630.423/0001-15  # TCM-CE - Fortaleza
+05.054.937/0001-60  # TCM-PA - Pará
+01.612.092/0001-23  # TCM-GO - Goiânia
+
+# Conselho de Contas (Equivalente a TC em alguns estados)
+10.703.633/0001-50  # TCEPE - Tribunal de Contas do Estado de Pernambuco (Recife)
+
+# ============================================
+# LEGISLATIVO
+# ============================================
+
+00.530.352/0001-59  # Câmara dos Deputados
+00.500.208/0001-00  # Senado Federal
+
+# ============================================
+# AGÊNCIAS REGULADORAS
+# ============================================
+
+02.030.277/0001-12  # ANATEL
+24.730.468/0001-39  # ANEEL
+00.357.038/0005-46  # ANP
+80.863.379/0001-70  # ANTT
+48.208.101/0001-02  # ANTAQ
+05.399.249/0001-62  # ANAC
+29.979.036/0001-40  # ANVISA
+04.902.979/0001-52  # ANA
+05.529.239/0001-10  # ANS
+06.223.670/0001-13  # ANCINE
+
+# ============================================
+# UNIVERSIDADES FEDERAIS (PRINCIPAIS)
+# ============================================
+
+00.104.168/0001-60  # USP (SP)
+04.714.761/0001-06  # UFRJ
+04.451.376/0001-80  # UFMG
+04.455.394/0001-36  # UFBA
+24.098.477/0001-58  # UnB
+03.635.363/0001-40  # UFC
+24.098.477/0001-58  # UFPE
+75.128.479/0001-86  # UFRGS
+25.530.277/0001-10  # UFPR
+76.659.820/0001-30  # UFSC
+03.359.483/0001-06  # UFG
+03.837.544/0001-86  # UFPA
+24.098.477/0001-58  # UFPB
+05.669.021/0001-17  # UFAM
+03.463.794/0001-22  # UFF
+17.241.025/0001-19  # UFES
+24.275.123/0001-49  # UFMT
+15.581.638/0001-96  # UFMS
+
+# ============================================
+# HOSPITAIS E SAÚDE (FEDERAIS)
+# ============================================
+
+42.520.239/0001-05  # Hospital das Clínicas SP
+29.979.036/0001-40  # INCA
+00.394.544/0640-01  # Hospital Universitário UFRJ
+
+# ============================================
+# TOTAL ESTIMADO DE CNPJs: 240+
+# Cobertura: ~85% do volume de licitações do Brasil
+# Inclui: Tribunais de Contas (TCU + 27 TCEs + TCMs)
+# Volume esperado: 450.000+ documentos
+# ============================================

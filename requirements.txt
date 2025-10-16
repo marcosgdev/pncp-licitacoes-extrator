@@ -1,0 +1,20 @@
+# Dependências básicas (obrigatórias)
+requests>=2.31.0
+tqdm>=4.66.0
+urllib3>=2.0.0
+
+# Cloud storage (opcional - escolha um ou mais)
+huggingface_hub>=0.19.0  # Para Hugging Face
+boto3>=1.34.0            # Para AWS S3
+PyDrive2>=1.19.0         # Para Google Drive
+
+# PDFs (opcional - recomendado para download_documentos_completos.py)
+PyPDF2>=3.0.0
+
+# OCR (opcional - apenas se usar --ocr)
+pdf2image>=1.16.0
+pytesseract>=0.3.10
+# NOTA: Tesseract OCR também precisa estar instalado no sistema
+# Windows: https://github.com/UB-Mannheim/tesseract/wiki
+# Linux: sudo apt-get install tesseract-ocr tesseract-ocr-por
+# Mac: brew install tesseract tesseract-lang
